@@ -1,0 +1,92 @@
+/* 
+Web Browser has some deafult styles
+
+*/
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+
+header {
+    background-color: lightcoral;
+    border: 1px solid;
+    height: 20vh;    /*viewport height*/
+    background-image: linear-gradient(skyblue, lightgray, lightblue, gray);
+    text-align: center;   /*Alingment for Text*/
+
+    /* Replacing the background colour to an image */
+
+    background-image: url(images/patrickwalking.gif);
+    background-size: 100% 100%;
+
+    /*Alingment for the Header or whatever*/
+
+}
+
+/*Configurations for the Header*/
+
+header h1 {
+    color: blue;  /*Text Colour*/
+    text-align: center;  /*Alingment for Text*/
+}
+
+main {
+    background-image: url(Images/fish.jpeg);
+    background-size: 100% 100%;
+    height: auto;
+}
+
+main section {
+    text-align: center;
+    border: solid 10px skyblue;
+}
+
+   /* Alingment regarding the images */
+
+main section img, h1, p {
+    padding: 20px;
+    margin: 10px;
+}
+
+main section img {
+    border-radius: 50%;
+}
+
+.gradient-bg{
+    background-color: rgba(86, 207, 207, 0.733);
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 40px;
+}
+
+footer {
+    background-color: aquamarine;
+    border: 1px solid;
+    height: 10vh;   /*viewport height*/ 
+    text-align: center;    /*Alingment for Text*/
+
+    /* Alingment for Footer */
+
+
+
+}
+
+/* Updated Alingment for Footer since there was an issue regarding the footer, the text kept going into the "main" container */
+
+footer p {
+    text-align: center;
+    padding: 0px;
+    margin: 0px;
+}
+
+/* Easy Alingment */
+
+.MyCentralize{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
